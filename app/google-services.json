@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDNAtrrv3sjCvx_M_mcno2UHvrEmmhAZzc"
+          "current_key": "{firebasestorage_key}"
         }
       ],
       "services": {
