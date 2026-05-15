@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "922552535682",
+    "project_id": "sensor-data-b0967",
+    "storage_bucket": "sensor-data-b0967.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922552535682:android:11dfc92b51ceb4e1f2c29b",
+        "android_client_info": {
+          "package_name": "com.example.sensorapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNAtrrv3sjCvx_M_mcno2UHvrEmmhAZzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
